@@ -38,3 +38,13 @@ Present evidence that you have shown individual responsibility, effective time-m
 - Behaved appropriately while completing the assignment – including professionalism, etiquette, supportive of others, timely and appropriate leadership, accountability and individual responsibility
 - Evaluated outcomes to help inform high-quality justified recommendations and decisions
 - Used appropriate methods of communication effectively
+
+(Actions folder contains code for each frame of the app development:
+- Frame 1.as = Home Page
+- Frame 10.as = Level 0
+- Frame 20.as = Level 1
+- Frame 30.as = Level 2
+- Frame 40.as = Congratulations Page
+- Frame 50.as = Instructions Page 1
+- Frame 60.as = Credits Page
+- Frame 70.as = Instructions Page 2)
